@@ -1,33 +1,9 @@
-# ---- PyInstaller ----
-/build/
-/dist/
-*.spec
+# ---- Rust ----
+/target/
 
 # ---- Локальная конфигурация пользователя ----
 # Список целевых процессов конкретного юзера не должен попадать в репозиторий
 config.json
-
-# ---- Виртуальные окружения ----
-.venv/
-venv/
-env/
-ENV/
-
-# ---- Python-кэши и байт-код ----
-__pycache__/
-*.py[cod]
-*$py.class
-*.pyo
-*.pyd
-
-# ---- Тестирование / покрытие ----
-.pytest_cache/
-.coverage
-.coverage.*
-htmlcov/
-.tox/
-.mypy_cache/
-.ruff_cache/
 
 # ---- IDE / редакторы ----
 .idea/
@@ -39,8 +15,3 @@ htmlcov/
 Thumbs.db
 Desktop.ini
 .DS_Store
-
-# ---- Дистрибутивы / пакеты ----
-*.egg-info/
-.eggs/
-dist-info/

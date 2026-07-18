@@ -1,0 +1,4 @@
+# Статически линкуем C-рантайм, чтобы exe не зависел от VCRUNTIME140.dll
+# и работал на чистой системе без установленных Visual C++ Redistributable.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
